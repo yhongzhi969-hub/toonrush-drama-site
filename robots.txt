@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yhongzhi969-hub.github.io/toonrush-drama-site/sitemap.xml
